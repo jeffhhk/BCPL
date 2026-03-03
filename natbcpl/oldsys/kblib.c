@@ -49,7 +49,7 @@ int intflag(void)
 }
 #endif
 
-#if defined(forLINUX) || defined(forSPARC)
+#if defined(forLinux) || defined(forSPARC)
 #include <unistd.h>
 #include <stdio.h>
 #include <stdlib.h>

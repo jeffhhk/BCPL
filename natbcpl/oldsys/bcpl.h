@@ -4,7 +4,7 @@
 **
 **  -DforMAC           for Apple MAC (not recently tested)
 **  -DforMIPS          for DEC R2000/3000 Workstations under Ultrix 4.3
-**  -DforLINUX         for Linux
+**  -DforLinux         for Linux
 **  -DforSUN4          for Sun4m under SunOS 4.1.3
 **  -DforSPARC         for Sun4m spac under SunOS 5.4
 **  -DforALPHA         for DEC Alpha under OSF1 V3.2 17 (64 bit wordsize)
@@ -63,7 +63,7 @@
 #define FILE_SEP_CH '/'
 #endif
 
-#ifdef forLINUX
+#ifdef forLinux
 #include <sys/stat.h>
 #include <time.h>
 #define WORD long

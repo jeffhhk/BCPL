@@ -6,13 +6,13 @@
 **  -DforMIPS          for DEC R2000/3000 Workstations under Ultrix 4.3
 **  -DforSGI           for SGI MIPS machines under Ultrix
 **  -DforARM           for ARM under RISC OS (under development)
-**  -DforLINUX         for Linux on a Pentium
+**  -DforLinux         for Linux on a Pentium
 **  -DforVmsItanium    for the Itanium under VMS
 **  -DforVmsVax        for the Vax under VMS
-**  -DforLINUX64       for 64-bit Linux
+**  -DforLinux64       for 64-bit Linux
 **  -DforGP2X          for the GP2X handheld Linux gaming machine
-**  -DforLINUXAMD64    for Linux on the AMD 64
-**  -DforLINUXPPC      for Linux on a PowerMac G4
+**  -DforLinuxAMD64    for Linux on the AMD 64
+**  -DforLinuxPPC      for Linux on a PowerMac G4
 **  -DforMacOSPPC      for Mac OS X on a Mac Power PC G4
 **  -DforMacOSX        for Mac OS X
 **  -DforSUN4          for Sun4m under SunOS 4.1.3
@@ -91,7 +91,7 @@
 #define PRINTF printf
 #define FILEPT FILE*
 
-#ifdef forLINUX
+#ifdef forLinux
 #include <sys/stat.h>
 #include <time.h>
 #include <fcntl.h>
@@ -176,7 +176,7 @@ typedef unsigned int socklen_t;
 #define UNIXNAMES
 #endif
 
-#ifdef forLINUXAMD64
+#ifdef forLinuxAMD64
 #include <sys/stat.h>
 #include <time.h>
 #include <sys/timeb.h>
@@ -217,7 +217,7 @@ typedef unsigned int socklen_t;
 #define UNIXNAMES
 #endif
 
-#ifdef forLINUXPPC
+#ifdef forLinuxPPC
 #include <sys/stat.h>
 #include <time.h>
 #include <sys/timeb.h>

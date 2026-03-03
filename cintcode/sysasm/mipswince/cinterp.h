@@ -5,7 +5,7 @@
 **  -DforMAC           for Apple MAC (not recently tested)
 **  -DforMIPS          for DEC R2000/3000 Workstations under Ultrix 4.3
 **  -DforMIPSwinCE     for WinCE 2.0 (MIPS processor)
-**  -DforLINUX         for Linux
+**  -DforLinux         for Linux
 **  -DforSUN4          for Sun4m under SunOS 4.1.3
 **  -DforSPARC         for Sun4m spac under SunOS 5.4
 **  -DforALPHA         for DEC Alpha under OSF1 V3.2 17

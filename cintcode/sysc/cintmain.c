@@ -2434,7 +2434,7 @@ BCPLWORD dosys(register BCPLWORD p, register BCPLWORD g)
 
                 const unsigned int secsperday = 60*60*24;
 
-//#if defined(forWIN32) || defined(forCYGWIN) || defined(forLINUX)
+//#if defined(forWIN32) || defined(forCYGWIN) || defined(forLinux)
 #if defined(forWIN32)
                 // Code for Windows, Cygwin and Linux
                 // ftime is obsolete and the advice is to use

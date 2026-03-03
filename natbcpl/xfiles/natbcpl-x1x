@@ -17,7 +17,7 @@ r#0A#0A
 /*.This.header.file.contains.machine/system.depende
 nt.#23defines#0A**.These.are.dependent.on.the.-D.pa
 rameter.specified.in.Makefile#2E#0A**.The.possible.
--D.parameters.are:#0A**#0A**..-DforLINUX.........fo
+-D.parameters.are:#0A**#0A**..-DforLinux.........fo
 r.Linux#0A**..-DforVmsItanium....for.the.Itanium.un
 der.VMS#0A**..-DforVmsVAX........for.the.VAX.under.
 VMS#0A**..-DforALPHA.........for.DEC.Alpha.under.OS

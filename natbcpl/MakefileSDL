@@ -43,7 +43,7 @@ LIBS =  obj/mlib.o obj/clib.o obj/blib.o obj/dlib.o obj/kblib.o obj/sdlfn.o obj/
 GP2XCC = /home/mr10/devkitPro/devkitGP2X/bin/arm-linux-gcc -O1 -static -DforGP2X -DNOFLOAT
 
 # The following for arm gnueabi-gcc under Linux
-#GP2XCC = arm-none-linux-gnueabi-gcc -O9 -static -DforLINUX -DNOFLOAT
+#GP2XCC = arm-none-linux-gnueabi-gcc -O9 -static -DforLinux -DNOFLOAT
 
 # Location of the SD card under Cygwin
 #SD = /cygdrive/g
@@ -71,9 +71,9 @@ SD = /media/535A-B0C2
 
 # For Linux with and without the SDL feature
 SDLLIBS =  `sdl-config --libs`
-#CC = gcc -O4 -DforLINUX -DSDLavail -DGLavail `sdl-config --cflags`
-CC = gcc -O4 -DforLINUX -DSDLavail `sdl-config --cflags`
-#CC = gcc -O9 -DforLINUX
+#CC = gcc -O4 -DforLinux -DSDLavail -DGLavail `sdl-config --cflags`
+CC = gcc -O4 -DforLinux -DSDLavail `sdl-config --cflags`
+#CC = gcc -O9 -DforLinux
 MLIB = i386/mlib.s
 NB = nb386
 

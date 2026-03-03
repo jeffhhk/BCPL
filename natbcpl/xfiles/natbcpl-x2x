@@ -567,7 +567,7 @@ truct.sgttyb.ttyb;#0A..ioctl(0,.TIOCGETP,.&ttyb);#0A
 ctl(0,.TIOCSETP,.&ttyb);#0A..return.0;#0A}#0A#0Aint
 .Readch(void)#0A{.return.getchar();#0A}#0A#0Aint.in
 tflag(void)#0A{.return.0;#0A}#0A#23endif#0A#0A#23if
-.defined(forLINUX).||.defined(forSPARC)#0A#23includ
+.defined(forLinux).||.defined(forSPARC)#0A#23includ
 e.<unistd#2Eh>#0A#23include.<stdio#2Eh>#0A#23includ
 e.<stdlib#2Eh>#0A#23include.<termios#2Eh>#0A#0A/*.U
 se.this.variable.to.remember.original.terminal.attr

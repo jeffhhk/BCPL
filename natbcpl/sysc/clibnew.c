@@ -1381,16 +1381,16 @@ BCPLWORD dosys(register BCPLWORD *p, register BCPLWORD *g)
 #ifdef forARM
 		res = 4;
 #endif
-#ifdef forLINUX
+#ifdef forLinux
 		res = 5;
 #endif
-#ifdef forLINUXamd64
+#ifdef forLinuxamd64
 		res = 6;
 #endif
 #ifdef forCYGWIN32
 		res = 7;
 #endif
-#ifdef forLINUXPPC
+#ifdef forLinuxPPC
 		res = 8;
 #endif
 #ifdef forSUN4

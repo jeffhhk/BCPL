@@ -165,7 +165,7 @@ natbcpl/sysc directory.
 
 #define FILEPT FILE*
 
-#ifdef forLINUX
+#ifdef forLinux
 #include <sys/stat.h>
 #include <time.h>
 #include <fcntl.h>
@@ -250,7 +250,7 @@ typedef unsigned int socklen_t;
 #define UNIXNAMES
 #endif
 
-#ifdef forLINUXAMD64
+#ifdef forLinuxAMD64
 #include <sys/stat.h>
 #include <time.h>
 #include <sys/timeb.h>
@@ -260,7 +260,7 @@ typedef unsigned int socklen_t;
 #define UNIXNAMES
 #endif
 
-#ifdef forLINUX64
+#ifdef forLinux64
 #include <sys/stat.h>
 #include <time.h>
 #include <sys/timeb.h>
@@ -301,7 +301,7 @@ typedef unsigned int socklen_t;
 #define UNIXNAMES
 #endif
 
-#ifdef forLINUXPPC
+#ifdef forLinuxPPC
 #include <sys/stat.h>
 #include <time.h>
 #include <sys/timeb.h>

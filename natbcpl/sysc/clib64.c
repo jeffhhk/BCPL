@@ -195,7 +195,7 @@ int badimplementation(void)
 ** is too large for a BCPL word on some machines (such as the DEC Alpha)
 */
 
-#if defined(forALPHA) || defined(forLINUXAMD64)
+#if defined(forALPHA) || defined(forLinuxAMD64)
 #define Fnolim 100
 
 FILEPT fpvec[Fnolim];
@@ -949,16 +949,16 @@ BCPLWORD dosys(register BCPLWORD *p, register BCPLWORD *g)
 #ifdef forARM
 		res = 4;
 #endif
-#ifdef forLINUX
+#ifdef forLinux
 		res = 5;
 #endif
-#ifdef forLINUXamd64
+#ifdef forLinuxamd64
 		res = 6;
 #endif
 #ifdef forCYGWIN32
 		res = 7;
 #endif
-#ifdef forLINUXPPC
+#ifdef forLinuxPPC
 		res = 8;
 #endif
 #ifdef forSUN4
@@ -1512,7 +1512,7 @@ BCPLWORD timestamp(BCPLWORD *v) {
 
   const unsigned int secsperday = 60*60*24;
 
-#if defined(forWIN32) || defined(forCYGWIN32) || defined(forLINUX)
+#if defined(forWIN32) || defined(forCYGWIN32) || defined(forLinux)
   { // Code for Windows, Cygwin and Linux
     // ftime is obsolete and the advice is to use
     // gettimeofday or clock_gettime
