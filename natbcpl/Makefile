@@ -53,7 +53,7 @@ LIBS =  obj/mlib.o obj/clib.o obj/blib.o obj/dlib.o obj/kblib.o obj/sdlfn.o
 GP2XCC = /home/mr10/devkitPro/devkitGP2X/bin/arm-linux-gcc -O9 -static -DforGP2X -DNOFLOAT
 
 # The following for arm gnueabi-gcc under Linux
-#GP2XCC = arm-none-linux-gnueabi-gcc -O9 -static -DforLINUX -DNOFLOAT
+#GP2XCC = arm-none-linux-gnueabi-gcc -O9 -static -DforLinux -DNOFLOAT
 
 # Select the appropriate definition of CC, LIBS and SYSM
 # SYSM gives the location of machine specific code (eg cintasm.s)
@@ -78,20 +78,20 @@ GP2XCC = /home/mr10/devkitPro/devkitGP2X/bin/arm-linux-gcc -O9 -static -DforGP2X
 #NB = nbarm
 
 # For Linux without SDL
-CC = gcc -O9 -DforLINUX
+CC = gcc -O9 -DforLinux
 MLIB = i386/mlib.s
 #NB = nb386
 NB = nb686
 
 # For Linux with SDL
 #SDLLIBS =  `sdl-config --libs`
-#CC = gcc -O4 -DforLINUX -DSDLavail `sdl-config --cflags`
+#CC = gcc -O4 -DforLinux -DSDLavail `sdl-config --cflags`
 #MLIB = i386/mlib.s
 #NB = nb386
 
 # For Linux with GL
 #SDLLIBS =  `sdl-config --libs`
-#CC = gcc -O4 -DforLINUX -DSDLavail -DGLavail `sdl-config --cflags`
+#CC = gcc -O4 -DforLinux -DSDLavail -DGLavail `sdl-config --cflags`
 #MLIB = i386/mlib.s
 #NB = nb386
 

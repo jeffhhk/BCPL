@@ -89,20 +89,20 @@ NB = nbamd64b64
 #NB = nbarm
 
 # For Linux without SDL
-# CC = gcc -O9 -DforLINUX
+# CC = gcc -O9 -DforLinux
 # MLIB = i386/mlib.s
 # NB = nb386
 #NB = nb686
 
 # For Linux with SDL
 #SDLLIBS =  `sdl-config --libs`
-#CC = gcc -O4 -DforLINUX -DSDLavail `sdl-config --cflags`
+#CC = gcc -O4 -DforLinux -DSDLavail `sdl-config --cflags`
 #MLIB = i386/mlib.s
 #NB = nb386
 
 # For Linux with GL
 #SDLLIBS =  `sdl-config --libs`
-#CC = gcc -O4 -DforLINUX -DSDLavail -DGLavail `sdl-config --cflags`
+#CC = gcc -O4 -DforLinux -DSDLavail -DGLavail `sdl-config --cflags`
 #MLIB = i386/mlib.s
 #NB = nb386
 

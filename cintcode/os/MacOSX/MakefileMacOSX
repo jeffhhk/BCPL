@@ -107,11 +107,11 @@ GP2XCC = /cygdrive/c/devkitGP2X/bin/arm-linux-gcc -O9 -static -DforGP2X
 #CC = gcc -O2 -DforARM
 #SYSM = ../cintcode/sysasm/arm
 
-#CC = gcc -O9 -DforLINUX -DSOUND -DCALLC
+#CC = gcc -O9 -DforLinux -DSOUND -DCALLC
 #SYSM = ../cintcode/sysasm/linux
 #FASTERP = obj/cintasm.o
 
-#CC = gcc -O9 -DforLINUX64
+#CC = gcc -O9 -DforLinux64
 #SYSM = ../cintcode/sysasm/linux64
 #FASTERP = obj/cintasm.o
 
@@ -133,12 +133,12 @@ CC = gcc -O9 -m32 -DforMacOSX
 ENDER = litender
 
 # The following is under development for AMD 64 Athlon machines
-#CC = gcc -O9 -DforLINUXAMD64
+#CC = gcc -O9 -DforLinuxAMD64
 #SYSM = ../cintcode/sysasm/linuxamd64
 
 # Version for the PowerMac G4 running Debian Linux was
 # kindly provided by Chris Emerson
-#CC = gcc -O9 -DforLINUXPPC
+#CC = gcc -O9 -DforLinuxPPC
 #SYSM = ../cintcode/sysasm/linuxppc
 #ENDER = bigender
 

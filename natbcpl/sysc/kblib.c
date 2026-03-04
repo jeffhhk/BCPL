@@ -21,7 +21,7 @@ and
 #include "bcpl.h"
 
 #if defined(forMIPS) || defined(forSUN4) || defined(forALPHA) || \
-    defined(forLINUXPPC) || defined(forMacOSPPC) || defined(forMacOSX)
+    defined(forLinuxPPC) || defined(forMacOSPPC) || defined(forMacOSX)
 #include <sys/ioctl.h>
 #include <sgtty.h>
 
@@ -212,8 +212,8 @@ int intflag(void)
 }
 #endif
 
-#if defined(forLINUX)||defined(forCYGWIN32)||defined(forSPARC)||\
-    defined(forGP2X)||defined(forLINUXAMD64)||defined(forARM)||\
+#if defined(forLinux)||defined(forCYGWIN32)||defined(forSPARC)||\
+    defined(forGP2X)||defined(forLinuxAMD64)||defined(forARM)||\
     defined(forAMD64b64)
 #include <unistd.h>
 #include <stdio.h>
